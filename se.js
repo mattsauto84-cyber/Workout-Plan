@@ -1,4 +1,4 @@
-const CACHE_NAME = 'workout-20w-v1';
+const CACHE_NAME = 'workout-20w-v2';
 const ASSETS = [
   './',
   './index.html',
