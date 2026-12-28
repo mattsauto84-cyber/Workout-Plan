@@ -1,4 +1,9 @@
-const CACHE_NAME = 'workout-20w-v2';
+
+
+
+JS icon
+sw
+const CACHE_NAME = 'workout-20w-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -26,3 +31,4 @@ self.addEventListener('fetch', (event) => {
     caches.match(event.request).then((cached) => cached || fetch(event.request))
   );
 });
+Analyzing
